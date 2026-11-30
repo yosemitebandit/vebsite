@@ -38,9 +38,9 @@ Here's how Audioverde converts a raw email into a podcast feed:
 ### Technical
 
 I started with a Cloudflare worker and expanded into using a variety of Cloudflare services:
-their queues, R2 (artifact storage), D1 (sql), KV (kv):
+Workflows, Queues, R2 (artifact storage), D1 (sql), KV (kv):
 
-{{ resize_image(path="projects/audioverde/cornelia-bindings.png", width=500, height=500, op="fit_width") }}
+{{ resize_image(path="projects/audioverde/cornelia-bindings.png", width=345, height=600, op="fit_width") }}
 
 Cloudflare is a fun platform -- very nice in terms of Typescript support,
 APIs, docs, really clean deploy process (under 10s for the whole thing),
@@ -56,7 +56,7 @@ Some details on the more interesting steps in the pipeline:
 ### Filtering
 
 Early on the in the workflow I send distilled content to an LLM
-(right now `gemini-2.5-pro`)
+(right now `gemini-3.8-flash`)
 and my simple prompt asks if the content is suitable for podcast narration.
 
 My thinking is that I should rule out spam
@@ -103,7 +103,7 @@ There is also an offline step that converts fonts to SVG paths, but I manage tha
 ### Figures
 
 Some incoming emails have visual elements, "figures."
-I download these and then an LLM (again `gemini-2.5-pro`) describes them.
+I download these and then an LLM (again `gemini-3.8-flash`) describes them.
 If it's a tracking pixel or some UI icon I just discard that.
 To help in the description, I give the LLM the text that surrounds the figure
 and I ask it to say something novel and try not to repeat the surrounding text.
@@ -123,32 +123,31 @@ while the right panel (e) shows a single plaque glowing yellow under fluorescenc
 ### Narration Script
 
 The crux of the whole operation is to create a script for the TTS engine to narrate.
-I prompt an LLM to create this script using the raw email content + figure descriptions.
-It's prompted to add the appropriate metadata like title, author and published date,
-as well as a coda and various custom `[PAUSE]` markers throughout.
-
-I had some issues with handling really large emails
-(specifically later in the workflow when we're dealing with large WAV files
-and bumping up against Cloudflare worker isolate memory limit of 128MB),
-and so at this stage we may split the episode into N roughly equal parts based on a character length threshold.
-These parts are processed as their own unique episodes with a bit of metadata to link it all together.
+I prompt an LLM (`gemini-3.8-flash`) with the email content + figure descriptions
+and ask it to give back the article text verbatim,
+minus ads (including the sneaky ones disguised as content) and minus newsletter boilerplate,
+with the figure descriptions woven in where the images were.
+Then the code wraps that in a templated intro (title, author, published date) and a coda,
+with `[[PAUSE]]` markers in between.
 
 
 ### TTS
 
 And finally we can generate some audio.
-I'm switching between `gpt-4o-mini-tts` and `gemini-2.5-pro/flash-preview-tts`.
-The gemini models are still in preview and have tighter rate limits.
+I use `gemini-3.8-flash-tts`.
+I used to switch between this and OpenAI's `gpt-4o-mini-tts`,
+but now everything (filtering, figures, script, TTS) runs on Gemini.
 I found 11Labs too expensive.
 
-The script is broken up into chunks of text and then sent out for TTS, 
+The script is broken up into ~2,000 character chunks and then sent out for TTS,
 and again this is mediated by a Cloudflare queue.
-The snippets of audio that come back are cached, then eventually glued back together in order.
-I inject some silence where the script has `[PAUSE]` markers.
-I add music to the beginning and end.
+Each chunk is encoded to MP3 (via lamejs) as soon as its audio comes back,
+with some intro music mixed into the first chunk and outro music into the last.
+I inject some silence where the script has `[[PAUSE]]` markers.
 
-The full epsisode WAV file is converted to MP3 via lamejs --
-I think I tried some WASM stuff here too but ended up going the pure js route.
+The chunk MP3s are streamed, in order, into a single MP3 file in R2, with an ID3 tag on the front.
+Because the bitrate is constant, the MP3 chunks can be glued together byte for byte,
+so no step ever holds the whole episode in memory.
 
 
 ### Observability
@@ -161,8 +160,8 @@ I also manually track costs --
 I store some metadata about each LLM call in D1 and calculate total costs at the end of the workflow
 using the vendor-provided pricing rates.
 Most of the costs come from TTS --
-for example `gpt-4o-mini-tts` costs about $0.90 per hour of generated output audio.
-Most newsletters are small and processing them costs about $0.10 each.
+`gemini-3.8-flash-tts` costs about $0.03 per minute of generated audio (~$1.60 per hour).
+Most newsletters are short and processing them costs about $0.10 each.
 
 
 ### Overall
