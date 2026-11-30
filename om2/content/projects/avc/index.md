@@ -1,5 +1,5 @@
 +++
-title = "AVC 2016"
+title = "Autonomous Vehicle Competition"
 date = 2016-09-18
 location = "Boulder"
 
