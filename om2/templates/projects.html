@@ -1,23 +1,15 @@
 {% extends "base.html" %}
 
 {% block content %}
-{% set drafts = section.pages | filter(attribute="draft", value=true) %}
-<div class='title-bar'>
-  <h1>
-    <a href="/">oakmachine</a>
-    /
-    {{ section.title }}
-  </h1>
-  {% if drafts %}
-  <label class='draft-toggle'>
-    <input type='checkbox' /> show drafts ({{ drafts | length }})
-  </label>
-  {% endif %}
-</div>
+<h1>
+  <a href="/">oakmachine</a>
+  /
+  {{ section.title }}
+</h1>
 
 <div class='captioned-gallery'>
   {% for page in section.pages %}
-  <a href="{{ page.permalink | safe }}"{% if page.draft %} class='draft'{% endif %}>
+  <a href="{{ page.permalink | safe }}">
     {% if page.extra.thumbnail %}
       {% set thumb = resize_image(path=page.extra.thumbnail, width=200, height=200, op="fill") %}
       <img src="{{ thumb.url }}" />
@@ -25,7 +17,6 @@
     <span class='caption'>
       {{ page.title }}
     </span>
-    <span class='date'>{{ page.date | date(format="%Y") }}{% if page.draft %} · draft{% endif %}</span>
   </a>
   {% endfor %}
 </div>
