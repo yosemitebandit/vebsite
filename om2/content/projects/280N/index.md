@@ -2,6 +2,7 @@
 title = "280N"
 date = 2025-08-25
 location = "Redwood City"
+draft = true
 
 [extra]
 thumbnail = "projects/280n/images/101/101-10.webp"
