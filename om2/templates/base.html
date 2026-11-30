@@ -13,9 +13,9 @@
       {% set title = "oakmachine" %}
     {% endif %}
     <title>{{ title }}</title>
-    <meta name="description" content="{{ config.extra.description }}">
+    <meta name="description" content="{{ config.description }}">
     <meta property="og:title" content="{{ title }}">
-    <meta property="og:description" content="{{ config.extra.description }}">
+    <meta property="og:description" content="{{ config.description }}">
     <meta property="og:site_name" content="oakmachine">
     <link rel="alternate" type="application/atom+xml" title="oakmachine" href="{{ get_url(path='atom.xml', trailing_slash=false) }}">
 

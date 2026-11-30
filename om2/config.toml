@@ -1,19 +1,11 @@
-# The URL the site will be built for
 base_url = "https://oakmachine.com"
+description = "Matt B builds and writes here."
 
-# Whether to automatically compile all Sass files in the sass directory
 compile_sass = false
-
 build_search_index = false
-
-generate_feed = true
+generate_feeds = true
 
 [markdown]
-# Whether to do syntax highlighting
-# Theme can be customised by setting the `highlight_theme` variable to a theme supported by Zola
-highlight_code = true
-
 render_emoji = true
 
 [extra]
-description = "Matt B builds and writes here."
