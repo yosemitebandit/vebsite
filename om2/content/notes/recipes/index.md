@@ -18,7 +18,7 @@ date = 2024-01-10
 - Poke
 - [Shakshuka with Feta](https://cooking.nytimes.com/recipes/1014721-shakshuka-with-feta) - NYT
 - Salad with Gnocchi
-- [Espresso Chili](http://www.epicurious.com/recipes/food/views/Black-Bean-and-Espresso-Chili-107639) - Bittman
+- Espresso Chili - Bittman
 - Chocolate Tofu (!) Pudding - Mark Bittman
 
 

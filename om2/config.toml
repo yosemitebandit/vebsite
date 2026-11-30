@@ -8,4 +8,17 @@ generate_feeds = true
 [markdown]
 render_emoji = true
 
+[link_checker]
+# these sites reject automated requests but work in a browser
+skip_prefixes = [
+  "https://linkedin.com/",
+  "https://www.linkedin.com/",
+  "https://math.stackexchange.com/",
+  "https://www.nytimes.com/",
+  "https://earthscience.stackexchange.com/",
+  "https://papers.ssrn.com/",
+  "https://stackoverflow.com",
+  "https://literal.club",
+]
+
 [extra]

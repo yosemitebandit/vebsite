@@ -10,7 +10,7 @@ date = 2024-03-02
 :pen: [`i^i` from Black Pen Red Pen](https://www.youtube.com/watch?v=WgOzdcvPb-k)
 - with the power of Euler's formula (1740)
 - but Cotes had `log(cos x + isin x) = ix` in 1714, why do we focus on Euler's form?
-- ah, [StackExchange explains](https://math.stackexchange.com/questions/1315733/difference-between-the-formula-of-roger-cotes-and-euler),
+- ah, [StackExchange explains](https://math.stackexchange.com/questions/1315733),
 this complex log was correct at the time but is no more!
 
 
@@ -58,5 +58,4 @@ the characters, setting, brilliant language, history, allusions, surreal element
 , [3](https://www.nytimes.com/2013/04/26/movies/midnights-children-adaptation-of-salman-rushdies-novel.html)
 , [4](https://www.nytimes.com/2001/09/16/magazine/midnight-s-children.html)
 , [5](https://archive.nytimes.com/www.nytimes.com/books/99/04/18/specials/rushdie-booker.html)
-, [6](https://www.postcolonialweb.org/pakistan/literature/rushdie/mcrev1.html)
-, [7](https://archive.nytimes.com/india.blogs.nytimes.com/2013/02/01/selling-salman-rushdiesmidnights-children-in-india/)
+, [6](https://archive.nytimes.com/india.blogs.nytimes.com/2013/02/01/selling-salman-rushdiesmidnights-children-in-india/)

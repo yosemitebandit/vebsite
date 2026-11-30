@@ -14,7 +14,7 @@ and I learned a lot from the local partners too.
 ## Rainwater Harvesting - Uganda (2007)
 
 I lived and worked for three weeks in rural Uganda with friends from the States
-(including [Patrick](http://stanford.edu/~ppye/), woo!)
+(including Patrick, woo!)
 and with our hosts from the Central Buganda University.
 An assessment team had visited the community in 2006 and, working with CBU,
 determined that clean water access was an area where we could lend a hand.
@@ -49,8 +49,7 @@ The biggest lesson: talk to the local group as often as possible, there really c
 
 ## Biomass Charcoal - Uganda (2007)
 
-My friends and I closely followed [Amy Smith](http://d-lab.mit.edu/people/amy_smith)
-and the [D-Lab's](http://d-lab.mit.edu/) research
+My friends and I closely followed Amy Smith and the [D-Lab's](http://d-lab.mit.edu/) research
 on biomass charcoal production.
 She was operating in Haiti, pyrolizing corn cobs to create a safe cooking fuel.
 Smoke-inhalation from indoor cooking fires is
@@ -75,7 +74,7 @@ leads local health programs, and offers technical training to the community.
 RASD and Ignitius are very well-respected within the community
 and this was our group's third year of working with him.
 
-My buddy [Will](http://iamwillpatrick.com) worked for many months
+My buddy [Will](https://willpatrick.xyz) worked for many months
 to plan out some of the infrastructure projects
 that RASD believed would help the organization make money and better serve the community.
 We worked with them during the summer to create a welding and carpentry workshop, classrooms, and a fence.

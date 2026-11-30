@@ -8,8 +8,8 @@ tags = ["werk", "python", "projects", "hardware", "favorites"]
 thumbnail = "projects/endaga/endaga-box-thumbnail.jpg"
 +++
 
-I worked for about six months at [Endaga](https://www.endaga.com), building low cost cellular infrastructure.
-Endaga built cell phone tower hardware -- entrepreneurs could buy our equipment
+I worked for about six months at Endaga, building low cost cellular infrastructure.
+We built cell phone tower hardware -- entrepreneurs could buy our equipment
 and use our cloud services to become the "Verizon" of their area.
 They could buy SIM cards and sell service to people in their community.
 Our system allowed operators to set their own prices for calls and SMS and,

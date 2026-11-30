@@ -62,4 +62,4 @@ This post-hoc analysis is antithetical to "True Science," traps you in false pos
 theoretical explanations for mined empirical results, how do we maintain meaningful
 quality control through our existing institutions and avoid overwhelming our traditional peer review process?"
 - Their generated papers are all released on github,
-all authored [by I.M. Harking](https://github.com/velikov-mihail/AI-Powered-Scholarship/blob/main/pdfs/OANCFCSTK_modified_v1.pdf), heh.
+all authored [by I.M. Harking](https://github.com/velikov-mihail/AI-Powered-Scholarship/blob/main/pdfs/OANCFCSTK_modified_v2_prod.pdf), heh.

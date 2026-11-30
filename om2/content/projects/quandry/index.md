@@ -65,19 +65,18 @@ This region-based segmentation technique came from
 
 ## Technical References
 
-* [Blob detection](http://scikit-image.org/docs/dev/auto_examples/plot_blob.html)
+* [Blob detection](https://scikit-image.org/docs/stable/auto_examples/features_detection/plot_blob.html)
 might be worth trying.
-* These [pylab methods](http://stackoverflow.com/questions/13586686/extract-external-contour-or-silhouette-of-image-in-python)
+* These [pylab methods](https://stackoverflow.com/questions/13586686/extract-external-contour-or-silhouette-of-image-in-python)
 might also be useful.
-* Same with this [skimage lecture](http://www.scipy-lectures.org/packages/scikit-image/)
+* Same with this [skimage lecture](https://scipy-lectures.org/packages/scikit-image/index.html)
 and the [mahotas project](https://github.com/luispedro/mahotas/).
 * The [morphsnakes](https://github.com/pmneila/morphsnakes)
 also generates good concave hulls (outlines of the pieces) but can be slow.
-* This [article on watershed markers](http://scikit-image.org/docs/dev/auto_examples/plot_marked_watershed.html)
+* This [article on watershed markers](https://scikit-image.org/docs/stable/auto_examples/segmentation/plot_marked_watershed.html)
 might help me generate those in a better way.
 * Hausdorff distance, Procrustes distance and dynamic time warping
 might be useful for comparing the sides of pieces (but I'm starting with Frechet distance).
-* Consider histogram equalization as per [this article](http://blog.yhathq.com/posts/image-processing-with-scikit-image.html).
 
 I've built a few small imaging rigs to take photographs with consistent lighting and camera positioning.
 I'm using a beaglebone black and an adafruit JPEG TTL camera with my own LED right ring.

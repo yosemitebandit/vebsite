@@ -12,7 +12,7 @@ lots of hackathons around the bay area!
 
 ## MEDuele - Berkeley (2011)
 
-Me and my friends [Steph](http://stephjang.com), [Will](http://iamwillpatrick.com) and [Patrick](http://stanford.edu/~ppye)
+Me and my friends [Steph](http://stephjang.com), [Will](https://willpatrick.xyz) and [Patrick](https://biox.stanford.edu/people/patrick-ye-0)
 built a multilingual nursing hotline and website, MEDuele, for the Cal Health Data Hackathon.
 We came up with the idea from Patrick's experience volunteering in a free South Bay medical clinic.
 Patrick, being the Renaissance man that he is,
@@ -67,7 +67,7 @@ The main site is in a state of flux.. but the code is [on github](https://github
 
 After building [MEDuele](https://github.com/yosemitebandit/meduele) in 2011,
 I returned to the [Cal Health Hackathon](http://blogs.ischool.berkeley.edu/hackinghealth/)
-to work with [Steph](http://stephjang.com/), [Patrick](http://stanford.edu/~ppye/),
+to work with [Steph](http://stephjang.com/), Patrick,
 [Cyrus](http://www.cyrusstoller.com/), [Jas](http://www.iamjasdeep.com/) and Kristen on another idea.
 
 One of the hackathon's challenges was to build something

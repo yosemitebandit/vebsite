@@ -7,15 +7,13 @@ Matt B builds and writes here.
 
 elsewhere
 - [github](https://github.com/yosemitebandit),
-[literal.club](https://literal.club/@oakmachine),
+[literal.club](https://literal.club/oakmachine),
 [linkedin](https://linkedin.com/in/mab43),
 [email](mailto:matt@oakmachine.com)
 
 friends
 - [Trevor](http://trevorshp.com)
 - [Will](https://willpatrick.xyz/)
-- [Tim](https://www.mirrorofimagination.com/)
-- [Ayush](http://ayushdubey.com/)
 - [Steph](https://www.stephjang.com/)
 - [Kelvin](https://www.kelvinguu.com/)
 - [Ben](https://benjaminreinhardt.com/)

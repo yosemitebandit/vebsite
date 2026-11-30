@@ -15,7 +15,7 @@ which links Rooney's novels to Rachel Cusk's Outline series, and I think I agree
 
 :bug: David Hillis's Tree of Life
 - in 2003, this UT Austin lab mapped rRNA similarity between ~3k species to produce this graphic;
-his original pdf is [here](http://www.zo.utexas.edu/faculty/antisense/DownloadfilesToL.html)
+his original pdf is [here](https://sites.utexas.edu/antisense/download-hillis-plot-tree-of-life/)
 
 {{ resize_image(path="notes/24-sep/tree.png", width=700, height=500, op="fit_width") }}
 

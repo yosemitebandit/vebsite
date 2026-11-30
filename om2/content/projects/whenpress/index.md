@@ -42,7 +42,7 @@ mostly because the device sends frequent "I'm alive" pings,
 and of course that bandwidth could be optimized.
 If this were a real product I imagine there could be cell and wifi versions too.
 
-Data is sent to a [custom backend](https://github.com/yosemitebandit/whenpress/blob/ffb962eb8384d79057fc56dfc78f5e094b094621/src/index.ts#L211)
+Data is sent to a [custom backend](https://github.com/yosemitebandit/whenpress/blob/ffb962eb8384d79057fc56dfc78f5e094b094621/src/index.ts)
 which I built with Cloudflare workers.
 I authenticate incoming messages and then store timestamps in Cloudflare KV.
 KV has everything else too: device registry, auth info and even the site's favicon.

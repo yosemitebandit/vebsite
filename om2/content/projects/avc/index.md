@@ -7,7 +7,7 @@ location = "Boulder"
 thumbnail = "projects/avc/carputer-at-the-starting-line.jpg"
 +++
 
-Me and some friends worked on a car for [Sparkfun's Autonomous Vehicle Competition](http://avc.sparkfun.com).
+Me and some friends worked on a car for [Sparkfun's Autonomous Vehicle Competition](https://news.sparkfun.com/5471).
 The race has your car make one (just one!) lap around a haybale-bordered track in Sparkfun HQ's parking lot.
 There are dirt sections, hoops to go through, barrels to dodge, jumps, zigzags
 and the famous "discombobulator" -- a spinning disc that most competitors just try to jump if they approach it at all.

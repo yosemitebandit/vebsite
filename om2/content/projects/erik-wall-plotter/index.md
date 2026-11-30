@@ -9,7 +9,7 @@ thumbnail = "projects/erik-wall-plotter/erik-thumbnail.jpg"
 +++
 
 Inspired by several other vertical wall-plotters we saw online,
-my buddy [Will](http://iamwillpatrick.com/) and I built Erik, a drawing robot.
+my buddy [Will](https://willpatrick.xyz) and I built Erik, a drawing robot.
 
 ![erik](erik-large.jpg "Erik the wall plotter")
 

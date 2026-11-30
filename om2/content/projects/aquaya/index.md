@@ -55,5 +55,4 @@ We wanted to change that so they could gather more data and compile reports more
 To this end I built Pipeline, a flexible system for data collection and aggregation.
 We went through a lot of iterations with our clients
 and it was very gratifying to build something that improved their data collection and analysis capabilities.
-It was in production at pipelinehq.org
-and is open sourced [on github](https://github.com/aquaya/pipeline).
+It was in production at pipelinehq.org and previously open sourced but seems to be gone now.
