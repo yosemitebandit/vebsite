@@ -12,7 +12,7 @@
   <a href="{{ page.permalink | safe }}">
     {% if page.extra.thumbnail %}
       {% set thumb = resize_image(path=page.extra.thumbnail, width=200, height=200, op="fill") %}
-      <img src="{{ thumb.url }}" />
+      <img src="{{ thumb.url }}" alt="" />
     {% endif %}
     <span class='caption'>
       {{ page.title }}

@@ -1,8 +1,10 @@
 <div>
 {% for asset in assets -%}
   {% set image = resize_image(path=asset, width=360, height=240, op="fit_height") %}
+  {% set name = asset | split(pat="/") | last | split(pat=".") | first | replace(from="-", to=" ") %}
+  {% if alts %}{% set alt = alts | nth(n=loop.index0) %}{% else %}{% set alt = name %}{% endif %}
   <a href="{{ get_url(path=asset) }}" target="_blank">
-    <img src="{{ image.url }}" />
+    <img src="{{ image.url }}" alt="{{ alt }}" />
   </a>
 {%- endfor %}
 </div>

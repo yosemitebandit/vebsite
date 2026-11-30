@@ -1,2 +1,3 @@
 {% set image = resize_image(path=path, width=width, height=height, op=op) %}
-<img src="{{ image.url }}" />
+{% set name = path | split(pat="/") | last | split(pat=".") | first | replace(from="-", to=" ") %}
+<img src="{{ image.url }}" alt="{{ alt | default(value=name) }}" />
