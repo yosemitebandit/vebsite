@@ -9,7 +9,7 @@ thumbnail = "projects/pseudo/code-screenshot.png"
 +++
 
 I built a barebones webapp + cli to learn more about rust --
-it's a "compiler" for pseudocode that runs in the cloud (:
+Pseudo is a "compiler" for pseudocode that runs in the cloud (:
 The source is [on github](https://github.com/yosemitebandit/pseudo).
 
 `pseudoc` is the local compiler -- it sends input files to the server,
