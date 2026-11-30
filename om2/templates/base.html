@@ -5,7 +5,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="google" content="notranslate" />
 
-    <title>oakmachine</title>
+    {% if page.title %}
+      {% set title = page.title ~ " · oakmachine" %}
+    {% elif section.title %}
+      {% set title = section.title ~ " · oakmachine" %}
+    {% else %}
+      {% set title = "oakmachine" %}
+    {% endif %}
+    <title>{{ title }}</title>
+    <meta name="description" content="{{ config.extra.description }}">
+    <meta property="og:title" content="{{ title }}">
+    <meta property="og:description" content="{{ config.extra.description }}">
+    <meta property="og:site_name" content="oakmachine">
+    <link rel="alternate" type="application/atom+xml" title="oakmachine" href="{{ get_url(path='atom.xml', trailing_slash=false) }}">
 
     <!--Oak photo by https://unsplash.com/@spencer_demera-->
     <link rel="icon" sizes="16x16" type="image/png" href="/icons/roble-favicon-16x16.png">

@@ -2,7 +2,6 @@
 title = "Quandry"
 date = 2015-09-28
 tags = ["python", "projects", "favorites"]
-draft = true
 
 [extra]
 thumbnail = "projects/quandry/quandry-out-thumbnail.png"
@@ -84,3 +83,6 @@ I've built a few small imaging rigs to take photographs with consistent lighting
 I'm using a beaglebone black and an adafruit JPEG TTL camera with my own LED right ring.
 I need to try taking photos on pieces of paper that have sharper contrast with the pieces --
 some of the white colors in the pieces get lost in the edge detection step.
+
+I shelved this one -- it was super tough!
+I revisited it in 2024 after seeing a much more successful puzzle-solving robot: [July 2024 notes](@/notes/24-jul/index.md).

@@ -49,3 +49,15 @@ a:has(img) {
   height: auto;
   padding: 0px;
 }
+.captioned-gallery .date {
+  display: block;
+}
+.date {
+  color: #888;
+  font-size: 0.85em;
+}
+@media (max-width: 600px) {
+  .captioned-gallery a {
+    flex-basis: calc(50% - 20px);
+  }
+}

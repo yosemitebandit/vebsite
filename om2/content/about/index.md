@@ -1,4 +1,5 @@
 +++
+title = "about"
 template = "about.html"
 +++
 
@@ -7,7 +8,6 @@ Matt B builds and writes here.
 elsewhere
 - [github](https://github.com/yosemitebandit),
 [literal.club](https://literal.club/@oakmachine),
-letterboxed,
 [linkedin](https://linkedin.com/in/mab43),
 [email](mailto:matt@oakmachine.com)
 

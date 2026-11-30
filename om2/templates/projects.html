@@ -17,6 +17,7 @@
     <span class='caption'>
       {{ page.title }}
     </span>
+    <span class='date'>{{ page.date | date(format="%Y") }}</span>
   </a>
   {% endfor %}
 </div>
