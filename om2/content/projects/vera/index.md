@@ -53,8 +53,6 @@ I ultimately just went with trim screws in a nice pattern.
 
 {{ gallery(
   assets=[
-    "projects/vera/gate/inspiration/hodges-gate.jpeg",
-    "projects/vera/gate/inspiration/atd-gates-la.jpeg",
     "projects/vera/gate/inspiration/trevors-gate.jpg",
     "projects/vera/gate/inspiration/measurements-sketch.jpg",
     "projects/vera/gate/inspiration/frame.jpg",
@@ -225,65 +223,85 @@ We'll check back next year to see how it does!
 
 ## Deck
 
-The deck is built! Finished photos to come -- for now, here's the planning.
+I built a simple deck into the backyard. I got started by drilling into the house : /
 
-I'd like to build something like this
+{{ gallery(
+  assets=[
+    "projects/vera/deck/PXL_20240806_004539777.jpg",
+    "projects/vera/deck/PXL_20240806_191850955.MP.jpg",
+    "projects/vera/deck/PXL_20240808_192251580.jpg",
+    "projects/vera/deck/PXL_20240809_204227814.jpg",
+])
+}}
 
-{{ resize_image(path="projects/vera/deck/deck-render-one.jpg", width=500, height=500, op="fit_width") }}
-{{ resize_image(path="projects/vera/deck/deck-render-two.jpg", width=500, height=500, op="fit_width") }}
+Next is cutting into the house (!) for flashing:
 
-But I want railings that turn towards the central tree and close off the deck's corner.
-In fact I'd like to integrate the tree into the edge of the deck.
-I'd like the whole thing to be free-standing so I don't have to mess with the stucco of the house.
-I'm thinking redwood decking.
-I'm thinking hidden fasteners (er though ideally without milling the edges of the decking), but not sure about that yet.
-I think the PT sub-structure can be built in a modular way, just so that it's easier to handle the materials.
-I like the idea of cable railing to preserve some of the view into the yard.
+{{ gallery(
+  assets=[
+    "projects/vera/deck/PXL_20240814_195542343.jpg",
+    "projects/vera/deck/PXL_20240814_202122427.jpg",
+    "projects/vera/deck/PXL_20240816_005835855.jpg",
+])
+}}
 
+Digging and posts. I thought about those cool screw-in pile thingies but went with what I know: concrete.
 
-### Sections
-1. draw site plan
-1. make major decisions on things like materials, footings
-1. make detailed drawing and cutlist; get quotes
-1. clear the site
-1. posts, beams, joists
-1. add decking
-1. build stairs
-1. add railing
-1. stain
+{{ gallery(
+  assets=[
+    "projects/vera/deck/PXL_20240912_233847650.jpg",
+    "projects/vera/deck/PXL_20241017_001304662.jpg",
+    "projects/vera/deck/PXL_20241018_002049669.jpg",
+])
+}}
 
+Joists. Simpson strong tie hardware everywhere:
 
-### Drawing the site plan
-Here's my sketch:
-{{ resize_image(path="projects/vera/deck/site-plan-sketch.jpg", width=500, height=500, op="fit_width") }}
+{{ gallery(
+  assets=[
+    "projects/vera/deck/PXL_20241018_170340357.jpg",
+    "projects/vera/deck/PXL_20241018_172141686.jpg",
+    "projects/vera/deck/PXL_20241018_215407094.jpg",
+    "projects/vera/deck/PXL_20241018_223939595.MP.jpg",
+])
+}}
 
+The pad is next. I should have prepped this more and/or done one pour instead of three:
 
+{{ gallery(
+  assets=[
+    "projects/vera/deck/PXL_20250625_222833206.jpg",
+    "projects/vera/deck/PXL_20250701_005825329.MP.jpg",
+])
+}}
 
-### Questions
-1. when do you put fabric and rocks and whatnot underneath the deck?
-do you do this after putting in posts? Probably yes: after the posts/beams are set.
-Though the FHB people did it earlier.
+Stringers, 2-by redwood decking and 1-by pine facing boards. Filled and painted the facing boards before the decking went on:
 
+{{ gallery(
+  assets=[
+    "projects/vera/deck/PXL_20250626_175553279.jpg",
+    "projects/vera/deck/PXL_20250719_001802957.MP.jpg",
+    "projects/vera/deck/PXL_20250719_003539239.MP.jpg",
+    "projects/vera/deck/PXL_20250722_004801523.jpg",
+    "projects/vera/deck/PXL_20250722_165635879.jpg",
+    "projects/vera/deck/PXL_20250725_015355904.jpg",
+])
+}}
 
+Trim, thanks to my sister for helping finish this bit!
 
-### Other tips
-1. ending with a full-width piece of decking:
-let the joists run long and calculate the length needed for a full piece of decking,
-or potentially even lay all the decking but the last piece, then cut the joists to the right length
-1. hand-routing the cut edges of decking:
-[this fellow](https://www.youtube.com/watch?v=4b4F7Fhkl7I) does a slight roundover
-which I guess would match the decking's other milled edges
-1. joist height relative to blocking: 
-from the same fellow above, looks like he drops the blocking a tad lower than the joists
-1. joist hangers:
-various people tack in their joists (flushing them to the girders) before attaching the actual hangers
-1. screwing down the decking:
-[this fellow](https://www.youtube.com/watch?v=3iSBTvV206c) locks in two parallel pieces of decking with several ft of gap in between,
-then he uses wedges to even out the internal pieces before screwing it all down
-1. everybody oils the end-grain of decking
-1. put joists in with bowing up so the decking flattens it out
-1. [setting posts after the beam (top-down)](https://www.finehomebuilding.com/project-guides/decks/setting-deck-posts-from-the-top-down)
+{{ gallery(
+  assets=[
+    "projects/vera/deck/PXL_20250730_205211554.MP.jpg",
+    "projects/vera/deck/PXL_20250730_194403445.jpg",
+    "projects/vera/deck/PXL_20250730_205226092.MP.jpg",
+    "projects/vera/deck/PXL_20250730_182724624.jpg",
+    "projects/vera/deck/PXL_20251129_224857842.MP.jpg",
+  ])
+}}
 
+Pretty much done! Hah I moved on to other things and never took a solid photo of everything stained with trim attached and the stone at the bottom.. some imagination required!
+
+{{ resize_image(path="projects/vera/deck/PXL_20250809_213737439.MP.jpg", width=500, height=500, op="fit_width") }}
 
 ### Reading/watching
 - [Fine Home Building](https://www.finehomebuilding.com/project-guides/decks) on a free-standing deck.
