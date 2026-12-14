@@ -5,6 +5,8 @@ template = "about.html"
 
 Matt B builds and writes here.
 
+{{ resize_image(path="about/me-on-the-w.jpg", width=500, height=500, op="fit_width", alt="me on the W") }}
+
 elsewhere
 - [github](https://github.com/yosemitebandit),
 [literal.club](https://literal.club/oakmachine),

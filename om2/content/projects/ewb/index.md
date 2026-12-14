@@ -26,6 +26,12 @@ This gave us estimates of supply and demand which we used to size several rainwa
 (Uganda has one and sometimes two rainy seasons.
 Our goal was to store enough water to get people through the dry spells).
 
+I got picked for the travel team
+and jumped in to the literature on the construction
+of RWH tanks, guttering systems, and other "accessories" that can help keep RWH tanks clean.
+The [Warwick DTU](http://www2.warwick.ac.uk/fac/sci/eng/research/civil/crg/dtu/rwh/) was a tremendous resource --
+they have very accessible papers on RWH tech and we used a lot of their ideas.
+
 I designed some formwork for building a 2900 gallon octagonal tank with 4" concrete walls.
 We built the formwork in the US and flew it to Uganda (!)
 We used the forms to pour three sections of two foot high walls on top of one another, after setting the foundation.
@@ -44,7 +50,10 @@ a really nice guy that has gone on to do interesting things all over Uganda.
 There were some challenges that I should probably note:
 The tiny community of Kasaka already had a handful of rainwater harvesting tanks in various states of disrepair,
 which made me wonder why our team was building another one.
+For the sake of "experiential learning," I was told
+to disregard Warwick's published methods for building a concrete tank and create my own.
 It was clear the Ugandans we worked with knew how to build these things and our formwork method was atypical.
+We also just generally struggled in our communication with the local partner group.
 The biggest lesson: talk to the local group as often as possible, there really can't be enough need-finding.
 
 ## Biomass Charcoal - Uganda (2007)
