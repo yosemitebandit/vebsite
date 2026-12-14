@@ -8,10 +8,16 @@ zola serve
 zola build
 ```
 
-pre-push hook runs `zola build` (one-time setup per clone):
+pre-push hook runs image checks and `zola build` (one-time setup per clone):
 
 ```
 git config core.hooksPath .githooks
+```
+
+optimize new photos (caps at 2000px, strips EXIF/GPS & motion-photo video trailers, converts `.jxl`/`.heic` to `.jpg`):
+
+```
+scripts/prep-images om2/content/projects/vera/deck
 ```
 
 check external links now and then (slow; hits the network):

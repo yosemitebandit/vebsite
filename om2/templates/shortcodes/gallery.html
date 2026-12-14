@@ -1,9 +1,16 @@
 <div>
 {% for asset in assets -%}
   {% set image = resize_image(path=asset, width=360, height=240, op="fit_height") %}
+  {% set meta = get_image_metadata(path=asset) %}
+  {% if meta.width > 2000 or meta.height > 2000 -%}
+    {% set full = resize_image(path=asset, width=2000, height=2000, op="fit") %}
+    {% set full_url = full.url %}
+  {%- else -%}
+    {% set full_url = get_url(path=asset) %}
+  {%- endif %}
   {% set name = asset | split(pat="/") | last | split(pat=".") | first | replace(from="-", to=" ") %}
   {% if alts %}{% set alt = alts | nth(n=loop.index0) %}{% else %}{% set alt = name %}{% endif %}
-  <a href="{{ get_url(path=asset) }}" target="_blank">
+  <a href="{{ full_url }}" target="_blank">
     <img src="{{ image.url }}" alt="{{ alt }}" />
   </a>
 {%- endfor %}
