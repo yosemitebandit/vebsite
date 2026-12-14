@@ -130,6 +130,7 @@ I wanted to sell or focus exclusively on technology (vs tech + services).
 At some point the board started building their case for regime change and hired consultants to evaluate the operations and exec team.
 Will tried to facilitate and remained super professional but the board was not communicative,
 nor were they truthful in my opinion.
+But fundamentally we, the founders, messed up managing our board and what they needed for a "good" outcome.
 It was all pretty chaotic and wasteful, unfortunately.
 I would warn other entrepreneurs against working with these firms
 but I don't think their funds are active anyway :shrug:
