@@ -135,7 +135,7 @@ but I would love to try canning sometime, I've never done it
 
 {{ gallery(
   assets=[
-    "notes/media/jam-jar.jpg",
-    "notes/media/jam-on-toast.jpg",
+    "notes/24-jun/jam-jar.jpg",
+    "notes/24-jun/jam-on-toast.jpg",
   ])
 }}

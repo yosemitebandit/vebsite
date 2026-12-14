@@ -1,9 +1,15 @@
 base_url = "https://oakmachine.com"
+title = "oakmachine"
 description = "Matt B builds and writes here."
+author = "Matt B"
 
 compile_sass = false
 build_search_index = false
 generate_feeds = true
+feed_limit = 20
+
+ignored_content = [".DS_Store", "**/.DS_Store"]
+ignored_static = [".DS_Store", "**/.DS_Store"]
 
 [markdown]
 render_emoji = true

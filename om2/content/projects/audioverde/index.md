@@ -5,7 +5,7 @@ location = "Redwood City"
 tags = ["software", "typescript"]
 
 [extra]
-thumbnail = "projects/audioverde/logo.png"
+thumbnail = "projects/audioverde/logo.jpg"
 +++
 
 I subscribe to a lot of email newsletters that are very intriguing,
@@ -46,7 +46,7 @@ Cloudflare is a fun platform -- very nice in terms of Typescript support,
 APIs, docs, really clean deploy process (under 10s for the whole thing),
 their CLI tool `wrangler` and their GUIs are nice too.
 I jumped through some hoops (noted below) to keep everything in their env and I'm glad it worked out.
-In other projects (like [FHAI](/projects/firsthello))
+In other projects (like [FHAI](@/projects/firsthello/index.md))
 I had to migrate part of the backend away from Cloudflare
 and onto a more "traditional" backend server environment (in that case Google Cloud Run).
 I'm glad I didn't have to do that here!
@@ -92,7 +92,7 @@ For now the custom part is just the sender's email address.
 Then I use the [resvg](https://www.npmjs.com/package/@resvg/resvg-wasm) web assembly module
 to convert SVG to PNG and save the result.
 
-{{ resize_image(path="projects/audioverde/artwork.png", width=500, height=600, op="fit_width") }}
+{{ resize_image(path="projects/audioverde/artwork.jpg", width=500, height=600, op="fit_width") }}
 
 The WASM binary is added directly in src.
 I think this pattern of using WASM opens up some cool things that could be done on Cloudflare Worker isolates,

@@ -39,4 +39,4 @@ The quick release chuck had to be disassembled and thankfully the bit wasn't ful
 Then I reassmelbed it all twice -- first time with the quick release collar backwards -- but now it's back to normal!
 It used to work, even with the jammed bit, but now it really cranks, and has been very fun to use on my back steps project:
 
-{{ resize_image(path="notes/24-oct/driving-screws.png", width=700, height=500, op="fit_height") }}
+{{ resize_image(path="notes/24-oct/driving-screws.jpg", width=700, height=500, op="fit_height") }}

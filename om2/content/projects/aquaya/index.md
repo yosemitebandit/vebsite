@@ -40,7 +40,7 @@ Back at the web portal you can transcribe (and maybe translate) the responses.
 
 ![IVRHub interface](ivrhub-screenshot.png "IVRHub interface")
 
-This one definitely had connections to one of my other projects, [MEDuele](/projects/meduele).
+This one definitely had connections to one of my other projects, [MEDuele](@/projects/bay-area-hackathons/index.md#meduele-berkeley-2011).
 Sadly we never tested it with real customers.
 The code is gone, alas, but would be easy to recreate!
 IIRC I wrote most of it in one day during a conference.

@@ -1,0 +1,125 @@
+#!/usr/bin/env python3
+"""Verify all local links, assets, and anchor targets in a built Zola site.
+
+Usage:
+  scripts/check-links <public-dir> [--base-url https://oakmachine.com]
+"""
+
+from __future__ import annotations
+
+import argparse
+import sys
+from html.parser import HTMLParser
+from pathlib import Path
+from urllib.parse import unquote
+
+
+class HtmlInspector(HTMLParser):
+    def __init__(self) -> None:
+        super().__init__()
+        self.refs: list[tuple[str, str]] = []
+        self.ids: set[str] = set()
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        d = dict(attrs)
+        elem_id = d.get("id")
+        if elem_id:
+            self.ids.add(elem_id)
+        if tag in ("a", "link") and d.get("href"):
+            self.refs.append((tag, d["href"] or ""))
+        elif tag in ("img", "script", "video", "audio", "source", "iframe") and d.get("src"):
+            self.refs.append((tag, d["src"] or ""))
+
+
+def resolve_target(root: Path, page_path: Path, raw_url: str, base_url: str) -> tuple[Path | None, str | None]:
+    """Return (target_file, fragment) for local URLs, or (None, None) for external/non-file URLs."""
+    url = raw_url.strip()
+    if not url or url.startswith(("mailto:", "tel:", "javascript:", "data:")):
+        return None, None
+
+    if url.startswith("#"):
+        return page_path, unquote(url[1:])
+
+    if url.startswith(base_url + "/"):
+        url = url[len(base_url) :]
+    elif url == base_url:
+        url = "/"
+    elif url.startswith(("http://", "https://", "//")):
+        return None, None
+
+    path_part, _, fragment = url.partition("#")
+    path_part = unquote(path_part.split("?", 1)[0])
+    fragment = unquote(fragment) if fragment else None
+
+    if not path_part:
+        return page_path, fragment
+
+    if path_part.startswith("/"):
+        candidate = root / path_part.lstrip("/")
+    else:
+        candidate = page_path.parent / path_part
+
+    if candidate.is_dir():
+        candidate = candidate / "index.html"
+    elif not candidate.exists() and (candidate.parent / candidate.name / "index.html").exists():
+        candidate = candidate / "index.html"
+
+    return candidate, fragment
+
+
+def check_site(root: Path, base_url: str) -> list[str]:
+    root = root.resolve()
+    base_url = base_url.rstrip("/")
+    parsed: dict[Path, HtmlInspector] = {}
+
+    for html_file in sorted(root.rglob("*.html")):
+        inspector = HtmlInspector()
+        inspector.feed(html_file.read_text(errors="replace"))
+        parsed[html_file.resolve()] = inspector
+
+    errors: list[str] = []
+    for html_file, inspector in parsed.items():
+        rel_page = html_file.relative_to(root)
+        for tag, url in inspector.refs:
+            target, fragment = resolve_target(root, html_file, url, base_url)
+            if target is None:
+                continue
+            try:
+                resolved = target.resolve()
+            except OSError:
+                errors.append(f"{rel_page}: <{tag}> -> {url} (invalid path)")
+                continue
+
+            if not resolved.exists():
+                errors.append(f"{rel_page}: <{tag}> -> {url} (missing target)")
+                continue
+
+            if fragment and resolved in parsed and fragment not in parsed[resolved].ids:
+                errors.append(f"{rel_page}: <{tag}> -> {url} (missing #{fragment})")
+
+    return errors
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("public_dir", type=Path, help="Path to built Zola output directory")
+    parser.add_argument("--base-url", default="https://oakmachine.com", help="Site base URL")
+    args = parser.parse_args()
+
+    if not args.public_dir.is_dir():
+        print(f"Error: {args.public_dir} is not a directory", file=sys.stderr)
+        return 1
+
+    errors = check_site(args.public_dir, args.base_url)
+    if errors:
+        print(f"Found {len(errors)} broken local reference(s):", file=sys.stderr)
+        for err in errors:
+            print(f"  {err}", file=sys.stderr)
+        return 1
+
+    print(f"All local links and assets OK in {args.public_dir}.")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

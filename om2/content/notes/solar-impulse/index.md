@@ -11,6 +11,7 @@ only about 30 knots!
 <iframe
   src="https://drive.google.com/file/d/1DL9lQfhnrX2cgGpjDnzBAMk24dcp4DA9Ag/preview"
   title="Solar Impulse landing at Moffett Field"
+  loading="lazy"
   width="100%"
   style="aspect-ratio: 4 / 3; border: 0; max-width: 800px"
   allowfullscreen>

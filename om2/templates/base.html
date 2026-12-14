@@ -12,25 +12,37 @@
     {% else %}
       {% set title = "oakmachine" %}
     {% endif %}
-    <title>{{ title }}</title>
-    <meta name="description" content="{{ config.description }}">
+    {% if page.description %}
+      {% set desc = page.description %}
+    {% elif section.description %}
+      {% set desc = section.description %}
+    {% else %}
+      {% set desc = config.description %}
+    {% endif %}
+    <title>{% block title %}{{ title }}{% endblock %}</title>
+    <meta name="description" content="{{ desc }}">
+    {% if current_url %}
+    <link rel="canonical" href="{{ current_url | safe }}">
+    <meta property="og:url" content="{{ current_url | safe }}">
+    {% endif %}
+    <meta property="og:type" content="{% if page.date %}article{% else %}website{% endif %}">
     <meta property="og:title" content="{{ title }}">
-    <meta property="og:description" content="{{ config.description }}">
+    <meta property="og:description" content="{{ desc }}">
     <meta property="og:site_name" content="oakmachine">
     <link rel="alternate" type="application/atom+xml" title="oakmachine" href="{{ get_url(path='atom.xml', trailing_slash=false) }}">
 
     <!--Oak photo by https://unsplash.com/@spencer_demera-->
     <link rel="icon" sizes="16x16" type="image/png" href="/icons/roble-favicon-16x16.png">
     <link rel="icon" sizes="32x32" type="image/png" href="/icons/roble-favicon-32x32.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="/icons/roble-apple-touch-icon.png">   
+    <link rel="apple-touch-icon" sizes="180x180" href="/icons/roble-apple-touch-icon.png">
 
     <link rel="stylesheet" href="{{ get_url(path='base.css', cachebust=true) | safe }}" />
   </head>
 
   <body>
-    <section class="section">
+    <main class="section">
       {% block content %} {% endblock %}
-    </section>
+    </main>
   </body>
 
 </html>

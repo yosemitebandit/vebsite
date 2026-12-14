@@ -50,7 +50,7 @@ only lightly grazing a barrier on the backstretch.
 Here's what the car sees, in jawdropping 160 x 120 resolution.
 We've overlayed the steering and throttle settings, as well as the odo measurements.
 
-<video controls width="500">
+<video controls preload="metadata" width="500">
   <source src="/projects/avc/avc-2016-morning-test.mp4" type="video/mp4">
 </video>
 
@@ -63,7 +63,7 @@ We competed in three official heats:
 the first heat had our car roll forward with great promise for about 3m and then promptly hit the brakes.
 It sat there stubbornly until the judges made us clear the track.
 
-<video controls width="500">
+<video controls preload="metadata" width="500">
   <source src="/projects/avc/avc-2016-heat-one.mp4" type="video/mp4">
 </video>
 
@@ -78,13 +78,13 @@ Our second heat was the most exciting run I saw from any car --
 Carputer fought through several haybales, hellbent on getting through the dirt,
 and then it took an unplanned turn towards the discombobulator..
 
-<video controls width="500">
+<video controls preload="metadata" width="500">
   <source src="/projects/avc/avc-2016-heat-two.mp4" type="video/mp4">
 </video>
 
 here's the audience's perspective:
 
-<iframe width="500" height="315" src="https://www.youtube.com/embed/RpsyCn09ZeE" frameborder="0" allowfullscreen></iframe>
+{{ youtube(id="RpsyCn09ZeE") }}
 
 As usual, the discombobulator won (:
 We nearly got very lucky and had the car right itself
@@ -96,7 +96,7 @@ we had added a throttle hack to try and slow down just for the first turn..
 that, a new untested model, and some camera white balance issues
 left us driving uncertainly towards an SFE videographer and then into a haybale.
 
-<video controls width="500">
+<video controls preload="metadata" width="500">
   <source src="/projects/avc/avc-2016-heat-three.mp4" type="video/mp4">
 </video>
 

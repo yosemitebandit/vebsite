@@ -11,8 +11,8 @@
   {% for page in section.pages %}
   <a href="{{ page.permalink | safe }}">
     {% if page.extra.thumbnail %}
-      {% set thumb = resize_image(path=page.extra.thumbnail, width=200, height=200, op="fill") %}
-      <img src="{{ thumb.url }}" alt="" />
+      {% set thumb = resize_image(path=page.extra.thumbnail, width=400, height=400, op="fill", format="webp") %}
+      <img src="{{ thumb.url }}" width="{{ thumb.width }}" height="{{ thumb.height }}" alt=""{% if loop.index > 8 %} loading="lazy"{% endif %} decoding="async" />
     {% endif %}
     <span class='caption'>
       {{ page.title }}

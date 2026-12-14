@@ -8,7 +8,7 @@ zola serve
 zola build
 ```
 
-pre-push hook runs image checks and `zola build` (one-time setup per clone):
+pre-push hook runs image checks, `zola build`, and local link checks (one-time setup per clone):
 
 ```
 git config core.hooksPath .githooks

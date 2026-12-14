@@ -53,11 +53,11 @@ More example cards from early deck-building:
 
 ---
 
-![puá](puá.png "puá")
+![puá](puá.jpg "puá")
 
 ---
 
-![reflejo](reflejo.png "reflejo")
+![reflejo](reflejo.jpg "reflejo")
 
 ---
 
