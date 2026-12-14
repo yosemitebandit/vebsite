@@ -3,13 +3,14 @@
 {% block content %}
 
 <div id='home-container'>
-  <img
-    src="{{ get_url(path='one.svg', cachebust=true) | safe }}"
-    alt="oak machine"
+  <canvas
+    id="oak"
     width="400"
     height="400"
-  />
-  <br />
+    role="img"
+    aria-label="oak machine"
+  ></canvas>
+  <script defer src="{{ get_url(path='oak.js', cachebust=true) | safe }}"></script>
 
   <a href="{{ get_url(path='@/notes/_index.md') }}">Notes</a>
   &nbsp;

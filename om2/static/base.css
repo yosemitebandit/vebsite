@@ -22,6 +22,14 @@ a:hover {
 #home-container {
   text-align: center;
 }
+#oak {
+  display: block;
+  margin: 0 auto 0.75rem;
+  width: 400px;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+}
 img {
   max-width: 100%;
 }
